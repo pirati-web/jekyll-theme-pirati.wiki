@@ -18,6 +18,21 @@ Tady vznikne přehled vychytávek `jekyll-theme-pirati` a zároveň návod jak v
 
 ## Regions
 
+Layout vychází z volebního rozcestníku Pardubického kraje. Informace o regionech lze zadat dvojím způsobem
+* položka `regions` v hlaviče
+* soubor `regions.yml` v `_data`
+Pro každký region můžete (a nemusíte) vyplnit náledující body:
+```
+  locality: Svitavy #název lokality
+  link: https://www.piratisvitavy.cz/
+  programLink: https://www.piratisvitavy.cz/volebni-program/
+  candidateListLink: https://www.piratisvitavy.cz/kandidati/
+  candidateListWithProgramLink: komunalni-volby/svitavy/
+  coa: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Svitavy_znak_2.jpeg/394px-Svitavy_znak_2.jpeg
+```
+[Příklad]() 
+TODO dodělat layout a pushnout odkaz
+
 # Right bar
 Informační boxy v pravé třetine stránky fungují ve většině layoutu.
 
