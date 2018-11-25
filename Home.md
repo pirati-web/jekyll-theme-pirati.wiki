@@ -27,8 +27,13 @@ rbar:
     - video
 ```
 
-## Facebook (**fb**)
+## Facebook (fb)
 Zobrazí facebookovou stránku (nikoliv skupinu) která je uvedená v `_config` jako `facebook.profilePageName`.
+
+## Twitter (tw)
+Zobrazí twitter účet, který je uvedený v `_config` jako `facebook.profilePageName`.
+
+## TODO spousta neuvedených rbaru
 
 ## Vlastní rbar
 
