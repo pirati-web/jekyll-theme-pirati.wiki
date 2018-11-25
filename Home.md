@@ -27,7 +27,7 @@ Pro každký region můžete (a nemusíte) vyplnit náledující body:
   link: https://www.piratisvitavy.cz/
   programLink: https://www.piratisvitavy.cz/volebni-program/
   candidateListLink: https://www.piratisvitavy.cz/kandidati/
-  candidateListWithProgramLink: komunalni-volby/svitavy/
+  candidateListWithProgramLink: komunalni-volby/svitavy/ #zadává se relativní url tj vše co je za `.cz/`
   coa: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Svitavy_znak_2.jpeg/394px-Svitavy_znak_2.jpeg
 ```
 [Příklad]() 
