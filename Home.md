@@ -15,6 +15,25 @@ Tady vznikne přehled vychytávek `jekyll-theme-pirati` a zároveň návod jak v
 * `taglist.html` vyrábí stránku /tags/ na kterou se dosáváte klikáním na tagy s tiskovek
 * `compress.html`, `home.html`, `redirect.html` deprecated, provděpodebně nikde nepoužité
 
-[rbar](#rbar)
+
 # Right bar
-Informační boxy v pravé třetine stránky.
+Informační boxy v pravé třetine stránky fungují ve většině layoutu.
+
+Pro zapnutí uveďte v hlavičce které right bary chcete použít v jakém pořadí např:
+```
+rbar: 
+    - fb
+    - tw
+    - video
+```
+
+## Vlastní rbar
+
+Samotný rbar uložte do soubru `_includes/right-bar/[your_name]`. Pro inspiraci hledejte v [thema](https://github.com/pirati-web/jekyll-theme-pirati/tree/master/_includes/right-bar)
+
+Pro zapnutí je třeba jej ještě zminit v `_includes/right-bar/custom-bars.html` kam přidáte řadky jako:
+```
+{% if include.rbar == 'intentionMapLink' %}
+    {% include right-bar/intention-map.html %}
+{% endif %}
+```
