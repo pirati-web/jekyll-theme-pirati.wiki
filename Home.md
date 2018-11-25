@@ -13,8 +13,10 @@ Tady vznikne přehled vychytávek `jekyll-theme-pirati` a zároveň návod jak v
 * `person.html` vyrábí stránku konkrétního člověka
 * `program.html` stránka programového bodu
 * `taglist.html` vyrábí stránku /tags/ na kterou se dosáváte klikáním na tagy s tiskovek
+* [`regions.html`](#regions) vyrábí rozcestník regionů
 * `compress.html`, `home.html`, `redirect.html` deprecated, provděpodebně nikde nepoužité
 
+## Regions
 
 # Right bar
 Informační boxy v pravé třetine stránky fungují ve většině layoutu.
