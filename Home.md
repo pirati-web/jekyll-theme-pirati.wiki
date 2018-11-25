@@ -66,6 +66,16 @@ youtube:
     title: "Další videa"
 ```
 
+## Koordinátoři dobrovolníků (kodo)
+Zobrazí profily všech lidí, kteří maji v profilovém souboru v hlavičce 
+```
+categories:
+  - kodo
+ordkodo: 1 # nepoviné
+```
+Seřazení jsou podle `ordkodo`
+
+
 ## TODO spousta neuvedených rbaru
 
 ## Vlastní rbar
