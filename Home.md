@@ -112,7 +112,11 @@ office:
     opening: "Pondělí 14:00 - 18:00, objednání návštěvy: kancelar-podebrady@pirati.cz nebo 778 111 462. Dne 18. 6. je z pracovních důvodů kancelář mimo provoz."
 ```
 
-## TODO spousta neuvedených rbaru
+## Přehled programových bodů (program)
+Čte data z  `_data/campaigns.yml` a hlaviček souborů v `_program/*` a částečně i stránky kde jsou požité. Lze rozšířit o informace dole přepsáním souboru `_includes/right-bar/bar_program.html`.
+
+## Nevyužáviané deprecated
+`bar_textbox`
 
 ## Vlastní rbar
 
