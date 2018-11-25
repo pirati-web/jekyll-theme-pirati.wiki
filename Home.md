@@ -52,6 +52,9 @@ Zobrazí facebookovou stránku (nikoliv skupinu) která je uvedená v `_config` 
 ## Twitter (tw)
 Zobrazí twitter účet, který je uvedený v `_config` jako `facebook.profilePageName`.
 
+## Youtube (video)
+[Získání odkazu](https://support.google.com/youtube/answer/171780?hl=en)
+
 ## TODO spousta neuvedených rbaru
 
 ## Vlastní rbar
