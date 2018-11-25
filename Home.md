@@ -27,6 +27,9 @@ rbar:
     - video
 ```
 
+## Facebook (**fb**)
+Zobrazí facebookovou stránku (nikoliv skupinu) která je uvedená v `_config` jako `facebook.profilePageName`.
+
 ## Vlastní rbar
 
 Samotný rbar uložte do soubru `_includes/right-bar/[your_name]`. Pro inspiraci hledejte v [thema](https://github.com/pirati-web/jekyll-theme-pirati/tree/master/_includes/right-bar)
