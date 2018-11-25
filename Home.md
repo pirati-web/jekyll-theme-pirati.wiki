@@ -53,7 +53,18 @@ Zobrazí facebookovou stránku (nikoliv skupinu) která je uvedená v `_config` 
 Zobrazí twitter účet, který je uvedený v `_config` jako `facebook.profilePageName`.
 
 ## Youtube (video)
-[Získání odkazu](https://support.google.com/youtube/answer/171780?hl=en)
+Do stránky vloží jedno video nebo playlist.
+Nejdřív [získejte odkaz](https://support.google.com/youtube/answer/171780?hl=en)
+Rbar se nastavuje v hlavičce. `title` a `button` jsou nepovinná. Vyplně právě jedno id nebo playlist podle toho jestli chtce vložit konkrétní video nebo vždy první z daného channelu.
+```
+youtube:
+  id: 5f0-nQLHHM4 
+  #playlist: PLKqQxo2sZ8NfKKow6zTMyVZF7jfzpIMw9
+  title: "Video"
+  button:
+    url: "https://www.youtube.com/user/CeskaPiratskaStrana/videos"
+    title: "Další videa"
+```
 
 ## TODO spousta neuvedených rbaru
 
