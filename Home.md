@@ -101,8 +101,11 @@ profiles:
   twitter: https://twitter.com/uzivatel.na.twitteru
   blog: http://blog.aktualne.cz/blogy/lukas-wagenknecht.php
   web: https://lukaswagenknecht.cz/
+  forum: #aktuálně se nepoužívá se nikde
   github:       https://github.com/kedrigern/
-  wikipedia: https://cs.wikipedia.org/wiki/Olga_Richterov%C3%A1
+  wikipedia: # aktuálně se nepoužívá nikde
+  report: https://forum.pirati.cz/poslanci-f884/reporty-olgy-richterove-t38991.html # Report poslance
+gT
 office:
   - address: Jiřího náměstí 39, 290 33  Poděbrady
     name: Poslanecká kancelář
