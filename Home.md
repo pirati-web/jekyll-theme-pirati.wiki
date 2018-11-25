@@ -14,3 +14,7 @@ Tady vznikne přehled vychytávek `jekyll-theme-pirati` a zároveň návod jak v
 * `program.html` stránka programového bodu
 * `taglist.html` vyrábí stránku /tags/ na kterou se dosáváte klikáním na tagy s tiskovek
 * `compress.html`, `home.html`, `redirect.html` deprecated, provděpodebně nikde nepoužité
+
+[rbar](#rbar)
+# Right bar
+Informační boxy v pravé třetine stránky.
