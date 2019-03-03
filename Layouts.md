@@ -30,3 +30,18 @@ Pro každký region můžete (a nemusíte) vyplnit náledující body:
   coa: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Svitavy_znak_2.jpeg/394px-Svitavy_znak_2.jpeg
 ```
 Adresu městckého znaku `coa` získáte tak že dané město najdete na wiki, kliknete na jeho znak, vpravo dole dáte sdílet, následně vložit a z html vezmete odkaz začínajíci `upload`.
+
+## Person
+Zobrazuje profil jednotlivého člověka, slouží na vykreselení lidí z _people.
+V hlavičle lidí je větši množství dat, z nichž některé jsou pro vykreslení té profilové stránky a mnohe jsou využity jinde po webu.
+Maximální využití možností je vidět [zde](https://github.com/pirati-web/jekyll-theme-pirati/edit/master/_people/aktivni-priznivec.md)
+
+## Kontakt
+Samotný obsah souboru s layoutem contact se vykreslí do pravého horního rohu. Pozor nepoužívejte MD nadpisy, ale ty co jsou v příkladu aby vypali stejně jako další na stránce.
+
+Vpravo nahoře je tabulka určená v _config.yml tam si můžete měnit i řádky.
+
+Vlevo dole jsou kontaní osoby ty jsou dány přímo u těch lidí v `_people`. Můžete mít rozdělený kontakt pro dobrovolní a media př je v Praze.
+
+Vpravo dole je kontaktni adresa - ta se bere buť z _config nebo z hlavičky a v hlavičce jde její zobrazení vypnout.
+
